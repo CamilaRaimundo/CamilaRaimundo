@@ -19,6 +19,7 @@
 ![Python](https://img.shields.io/badge/-Python-000?style=for-the-badge&logo=python)
 ![Power BI](https://img.shields.io/badge/-Power%20BI-000?style=for-the-badge&logo=powerbi)
 ![C++](https://img.shields.io/badge/-C++-000?style=for-the-badge&logo=c++)
+![R](https://img.shields.io/badge/-R-000?style=for-the-badge&logo=R)
 
 <!--
 ![Node.js](https://img.shields.io/badge/-Node.js-000?style=for-the-badge&logo=node.js)
