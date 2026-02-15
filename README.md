@@ -34,11 +34,8 @@
 - 🎓 **Ensino Médio Técnico** com Curso Técnico de Informática pelo CTI
 - 🎓 **Ciências da Computação** em andamento na UNISAGRADO
   
-### Experiência | Experience
-- 💻 Maior experiência em **desenvolvimento Front-End**
 
 ### Interesses | Interests
-- 🌐 Desenvolvimento Front-End
 - 🚀 Busca constante por **novos desafios e oportunidades**
 
 ### Objetivo | Goal
